@@ -1,0 +1,29 @@
+# ── Credentials & secrets ──────────────────────────────────────────────────────
+# Contains N8N_API_KEY (JWT token) — never commit
+.mcp.json
+
+# Environment variable files
+.env
+.env.*
+!.env.example
+
+# ── Claude Code local config ────────────────────────────────────────────────────
+# Local permissions and session state (machine-specific)
+.claude/settings.local.json
+.claude/
+
+# ── OS / editor artifacts ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# JetBrains
+.idea/
+
+# VSCode
+.vscode/
+
+# ── Node (if n8n-mcp or tooling is ever installed locally) ──────────────────────
+node_modules/
+npm-debug.log*
+yarn-error.log*
